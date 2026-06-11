@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c98501bf8487594b912950814712d4b, type: 3}
+  m_Name: Database
+  m_EditorClassIdentifier: Assembly-CSharp::FleetGameContent.Scripts.SO.Database
+  <Ships>k__BackingField:
+  - {fileID: 11400000, guid: 2c22ea11a3d618a4a8e511cc38eb3180, type: 2}
+  - {fileID: 11400000, guid: 9dd56c6f2c938af45a5d34f153f49b94, type: 2}
+  - {fileID: 11400000, guid: 8ca8faa2c3fad4742968601df70b3524, type: 2}
+  <Engines>k__BackingField:
+  - {fileID: 11400000, guid: c2fd1bda17db2bc4598d4aa8f664e95e, type: 2}
+  - {fileID: 11400000, guid: 032ff6309c41cb840836ca53397d0194, type: 2}
+  - {fileID: 11400000, guid: 378de634b0ff9364b94e8cc3b15947cd, type: 2}
+  - {fileID: 11400000, guid: 2d19f8010d6a67546ab465c67cfa994e, type: 2}
+  - {fileID: 11400000, guid: 14116f575ca06fa49968b12c9e91a360, type: 2}
+  <Guns>k__BackingField:
+  - {fileID: 11400000, guid: a72ab271c43d7f24faa590348f1bace3, type: 2}
+  - {fileID: 11400000, guid: 1a197d9cf84f4664191192f006734220, type: 2}
+  - {fileID: 11400000, guid: dec04e7e001662843a7d7ed788f60fff, type: 2}
+  - {fileID: 11400000, guid: c28a5cb4ae97aa842ab02b0999f5a0b7, type: 2}
+  - {fileID: 11400000, guid: af62a16b63aab704f83791f54deb5998, type: 2}
+  - {fileID: 11400000, guid: e07108c6fe4dbe54584bdd46fb06341a, type: 2}
+  <Shields>k__BackingField:
+  - {fileID: 11400000, guid: fa62ed4b073aff64d8f7e90444ded796, type: 2}
+  - {fileID: 11400000, guid: 37c164650ae397549bd958fc545abeca, type: 2}
+  - {fileID: 11400000, guid: 075498fc2b7829840b4d7cdcfa8e28aa, type: 2}
+  - {fileID: 11400000, guid: 562148564bad9a941aa5fc072086d303, type: 2}
+  - {fileID: 11400000, guid: 3abc834a5ec351f4cbebe38e642dc214, type: 2}
+  - {fileID: 11400000, guid: e542f76eb4531ed41859032b5ed38119, type: 2}
+  - {fileID: 11400000, guid: 756b63ccb41f14945845dc0b644020df, type: 2}

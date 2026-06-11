@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bee4d948405ea5a479d453a6330eea77, type: 3}
+  m_Name: ShieldGen4
+  m_EditorClassIdentifier: Assembly-CSharp::FleetGameContent.Scripts.SO.ShieldPerformance
+  <Id>k__BackingField: 4
+  <PrefabReference>k__BackingField: {fileID: 256017142069035896, guid: 60d27009c90c08d4a9d50bd0b9a61a5a, type: 3}
+  <CompatibleShips>k__BackingField:
+  - {fileID: 11400000, guid: 9dd56c6f2c938af45a5d34f153f49b94, type: 2}
+  <Name>k__BackingField: WA Equilibrium
+  <Manufacturer>k__BackingField: Apricot
+  <Description>k__BackingField: A precision-tuned defense matrix balancing field
+    density and recovery. Optimized for the WhiteAngel's agile frame to ensure stable
+    protection during high-velocity maneuvers.
+  <Specifications>k__BackingField: 'Total shield health:
+
+    150
+
+    Regeneration
+    speed:
+
+    15 per s'
+  priceCredits: 45

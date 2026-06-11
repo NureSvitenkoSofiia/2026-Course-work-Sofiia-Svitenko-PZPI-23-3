@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3244016f88cb0d4d88e4769c0e5f451, type: 3}
+  m_Name: Gun1
+  m_EditorClassIdentifier: Assembly-CSharp::FleetGameContent.Scripts.SO.GunPerformance
+  <Id>k__BackingField: 1
+  <PrefabReference>k__BackingField: {fileID: 1482734293044833183, guid: 82eda0de93e717748980426766febdd5, type: 3}
+  <CompatibleShips>k__BackingField:
+  - {fileID: 11400000, guid: 2c22ea11a3d618a4a8e511cc38eb3180, type: 2}
+  - {fileID: 11400000, guid: 8ca8faa2c3fad4742968601df70b3524, type: 2}
+  <Name>k__BackingField: 'BP firestorm M1 '
+  <Manufacturer>k__BackingField: Bulletproof corp.
+  <Description>k__BackingField: A rapid-fire rotary cannon designed for suppression.
+    Sacrifices individual kinetic impact for an overwhelming, relentless hail of
+    projectiles.
+  <Specifications>k__BackingField: 'Damage:
+
+    15
+
+    Fire cooldown:
+
+    0.3
+    s
+
+    Aim FOV:
+
+    135 d hor + 100 d vert'
+  priceCredits: 45

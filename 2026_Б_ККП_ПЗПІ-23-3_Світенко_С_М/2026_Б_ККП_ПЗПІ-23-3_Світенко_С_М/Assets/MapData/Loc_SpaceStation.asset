@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f3390a69fc0fdc4c9e6667fcbabeede, type: 3}
+  m_Name: Loc_SpaceStation
+  m_EditorClassIdentifier: Assembly-CSharp::MapLocation
+  locationName: Asteroid Belt
+  sceneToLoad: 
+  mapCoordinates: {x: 400, y: 250}
+  difficultyLevel: 2
+  isTemporaryEvent: 0
+  eventDurationSeconds: 0
+  possibleLootTags: []

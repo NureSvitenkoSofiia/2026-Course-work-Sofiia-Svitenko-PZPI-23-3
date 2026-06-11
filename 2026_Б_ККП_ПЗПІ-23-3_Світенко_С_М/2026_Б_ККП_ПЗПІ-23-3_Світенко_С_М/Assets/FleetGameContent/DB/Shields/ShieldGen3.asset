@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bee4d948405ea5a479d453a6330eea77, type: 3}
+  m_Name: ShieldGen3
+  m_EditorClassIdentifier: Assembly-CSharp::FleetGameContent.Scripts.SO.ShieldPerformance
+  <Id>k__BackingField: 3
+  <PrefabReference>k__BackingField: {fileID: 256017142069035896, guid: 9d4dcff2274a70743be6c8a038520577, type: 3}
+  <CompatibleShips>k__BackingField:
+  - {fileID: 11400000, guid: 9dd56c6f2c938af45a5d34f153f49b94, type: 2}
+  <Name>k__BackingField: WA Integrated
+  <Manufacturer>k__BackingField: Apricot
+  <Description>k__BackingField: A specialized defensive array custom-fitted for the
+    WhiteAngel Interceptor. Engineered for high-speed evasion, providing elite-grade
+    energy dissipation during rapid atmospheric or orbital pursuits.
+  <Specifications>k__BackingField: 'Total shield health:
+
+    120
+
+    Regeneration
+    speed:
+
+    20 per s'
